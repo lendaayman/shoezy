@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Shoezy — Premium footwear for every step. Walk with confidence.">
+  <title>Shoezy | Premium Footwear</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="header" id="header">
+    <nav class="navbar container">
+      <a href="#home" class="logo">
+        <span class="logo-icon"><i class="fas fa-shoe-prints"></i></span>
+        <span class="logo-text">Shoe<span class="accent">zy</span></span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link active" data-i18n="nav_home">Home</a></li>
+        <li><a href="#why-us" class="nav-link" data-i18n="nav_why">Why Us</a></li>
+        <li><a href="#categories" class="nav-link" data-i18n="nav_categories">Categories</a></li>
+        <li><a href="#new-arrivals" class="nav-link" data-i18n="nav_new">New Arrivals</a></li>
+        <li><a href="#sale" class="nav-link" data-i18n="nav_sale">Sale</a></li>
+        <li><a href="#products" class="nav-link" data-i18n="nav_products">Products</a></li>
+        <li><a href="#cart" class="nav-link" data-i18n="nav_cart">Cart</a></li>
+        <li><a href="#contact" class="nav-link" data-i18n="nav_contact">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="lang-toggle" id="langToggle" type="button">عربي</button>
+        <button class="icon-btn" id="searchBtn" aria-label="Search"><i class="fas fa-search"></i></button>
+        <button class="icon-btn cart-btn" id="headerCartBtn" type="button" aria-label="Cart">
+          <i class="fas fa-shopping-bag"></i>
+          <span class="cart-count">0</span>
+        </button>
+        <button class="hamburger" id="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- 1. HERO -->
+    <section class="hero" id="home">
+      <div class="hero-bg">
+        <img src="images/hero.jpg" alt="Premium sneaker" loading="eager">
+        <div class="hero-overlay"></div>
+      </div>
+      <div class="hero-content container">
+        <span class="hero-tag fade-in" data-i18n="hero_tag">New Season Collection 2026</span>
+        <h1 class="hero-title fade-in"><span data-i18n="hero_title">Walk with</span> <span class="accent" data-i18n="hero_title_accent">Confidence</span></h1>
+        <p class="hero-subtitle fade-in" data-i18n="hero_subtitle">Discover premium footwear crafted for style, comfort, and performance.</p>
+        <div class="hero-buttons fade-in">
+          <a href="#products" class="btn btn-primary" data-i18n="hero_shop">Shop Now</a>
+          <a href="#categories" class="btn btn-outline" data-i18n="hero_explore">Explore Collection</a>
+        </div>
+        <div class="hero-stats fade-in">
+          <div class="stat"><strong>500+</strong><span data-i18n="stat_products">Products</span></div>
+          <div class="stat"><strong>50K+</strong><span data-i18n="stat_customers">Happy Customers</span></div>
+          <div class="stat"><strong>4.9</strong><span data-i18n="stat_rating">Average Rating</span></div>
+        </div>
+      </div>
+      <div class="scroll-indicator"><span data-i18n="scroll">Scroll</span><i class="fas fa-chevron-down"></i></div>
+    </section>
+
+    <!-- 2. WHY CHOOSE US -->
+    <section class="section why-us" id="why-us">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag" data-i18n="why_tag">Our Promise</span>
+          <h2 class="section-title" data-i18n="why_title">Why Choose Us</h2>
+          <p class="section-desc" data-i18n="why_desc">Experience the Shoezy difference with premium service at every step.</p>
+        </div>
+        <div class="features-grid">
+          <div class="feature-card reveal glass">
+            <div class="feature-icon"><i class="fas fa-gem"></i></div>
+            <h3 data-i18n="feat_quality">Premium Quality</h3>
+            <p data-i18n="feat_quality_desc">Handpicked materials and expert craftsmanship in every pair we deliver.</p>
+          </div>
+          <div class="feature-card reveal glass">
+            <div class="feature-icon"><i class="fas fa-truck-fast"></i></div>
+            <h3 data-i18n="feat_delivery">Fast Delivery</h3>
+            <p data-i18n="feat_delivery_desc">Express shipping across Egypt. Arrives at your door in 2–3 days.</p>
+          </div>
+          <div class="feature-card reveal glass">
+            <div class="feature-icon"><i class="fas fa-rotate-left"></i></div>
+            <h3 data-i18n="feat_returns">Easy Returns</h3>
+            <p data-i18n="feat_returns_desc">30-day hassle-free returns. Not the perfect fit? We will make it right.</p>
+          </div>
+          <div class="feature-card reveal glass">
+            <div class="feature-icon"><i class="fas fa-shield-halved"></i></div>
+            <h3 data-i18n="feat_payment">Secure Payment</h3>
+            <p data-i18n="feat_payment_desc">Safe and protected transactions for every order you place.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. FEATURED CATEGORIES -->
+    <section class="section categories" id="categories">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag" data-i18n="cat_tag">Shop by Category</span>
+          <h2 class="section-title" data-i18n="cat_title">Featured Categories</h2>
+          <p class="section-desc" data-i18n="cat_desc">Find the perfect pair for every occasion.</p>
+        </div>
+        <div class="category-grid">
+          <a href="#products" class="category-card reveal glass" data-category="men">
+            <img src="images/products/men-training.jpg" alt="Men Shoes">
+            <div class="category-info"><h3 data-i18n="cat_men">Men Shoes</h3><span><span data-i18n="shop_now">Shop Now</span> <i class="fas fa-arrow-right"></i></span></div>
+          </a>
+          <a href="#products" class="category-card reveal glass" data-category="women">
+            <img src="OIP (3).webp" alt="Women Shoes">
+            <div class="category-info"><h3 data-i18n="cat_women">Women Shoes</h3><span><span data-i18n="shop_now">Shop Now</span> <i class="fas fa-arrow-right"></i></span></div>
+          </a>
+          <a href="#products" class="category-card reveal glass" data-category="kids">
+            <img src="sports-shoes-for-kids-generative-ai-photo.jpg" alt="Kids">
+            <div class="category-info"><h3 data-i18n="cat_kids">Kids Collection</h3><span><span data-i18n="shop_now">Shop Now</span> <i class="fas fa-arrow-right"></i></span></div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. NEW ARRIVALS -->
+    <section class="section new-arrivals" id="new-arrivals">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag" data-i18n="new_tag">Just Dropped</span>
+          <h2 class="section-title" data-i18n="new_title">New Arrivals</h2>
+          <p class="section-desc" data-i18n="new_desc">Be the first to step into our latest designs.</p>
+        </div>
+        <div class="product-grid" id="newArrivalsGrid"></div>
+      </div>
+    </section>
+
+    <!-- 5. SALE -->
+    <section class="sale-banner" id="sale">
+      <div class="sale-bg">
+        <img src="images/sale.jpg" alt="Sale">
+        <div class="sale-overlay"></div>
+      </div>
+      <div class="container sale-content reveal">
+        <span class="sale-tag" data-i18n="sale_tag">Limited Time Offer</span>
+        <h2 class="sale-title"><span data-i18n="sale_title">Up to</span> <span class="accent" data-i18n="sale_off">50% OFF</span></h2>
+        <p class="sale-desc" data-i18n="sale_desc">Don't miss out on our biggest sale of the season.</p>
+        <div class="countdown" id="countdown">
+          <div class="countdown-item glass"><span class="countdown-value" id="days">00</span><span class="countdown-label" data-i18n="days">Days</span></div>
+          <div class="countdown-item glass"><span class="countdown-value" id="hours">00</span><span class="countdown-label" data-i18n="hours">Hours</span></div>
+          <div class="countdown-item glass"><span class="countdown-value" id="minutes">00</span><span class="countdown-label" data-i18n="minutes">Minutes</span></div>
+          <div class="countdown-item glass"><span class="countdown-value" id="seconds">00</span><span class="countdown-label" data-i18n="seconds">Seconds</span></div>
+        </div>
+        <a href="#products" class="btn btn-primary btn-lg" data-i18n="sale_btn">Shop Sale</a>
+      </div>
+    </section>
+
+    <!-- 6. PRODUCTS -->
+    <section class="section products-section" id="products">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag" data-i18n="prod_tag">Our Collection</span>
+          <h2 class="section-title" data-i18n="prod_title">Products</h2>
+          <p class="section-desc" data-i18n="prod_desc">Browse our full range of premium footwear.</p>
+        </div>
+        <div class="product-tabs reveal">
+          <button class="product-tab active" data-tab="men" data-i18n="tab_men">Men Shoes</button>
+          <button class="product-tab" data-tab="women" data-i18n="tab_women">Women Shoes</button>
+          <button class="product-tab" data-tab="kids" data-i18n="tab_kids">Kids Shoes</button>
+        </div>
+        <div class="product-grid" id="productsGrid"></div>
+      </div>
+    </section>
+
+    <!-- 7. CART -->
+    <section class="section cart-section alt-bg" id="cart">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag" data-i18n="cart_tag">Checkout</span>
+          <h2 class="section-title" data-i18n="cart_title">Shopping Cart</h2>
+          <p class="section-desc" data-i18n="cart_desc">Complete your order details below.</p>
+        </div>
+        <form class="cart-form reveal glass" id="cartForm" novalidate>
+          <div class="form-row">
+            <div class="form-field">
+              <label for="cartBuyerName" data-i18n="cart_name">Buyer Name <span class="required">*</span></label>
+              <input type="text" id="cartBuyerName" data-i18n-placeholder="cart_name_ph" placeholder="Enter full name" required pattern="[A-Za-z\u0600-\u06FF\s]+" title="Letters only">
+              <span class="field-error" id="errName"></span>
+            </div>
+            <div class="form-field">
+              <label for="cartPhone" data-i18n="cart_phone">Phone Number <span class="required">*</span></label>
+              <input type="tel" id="cartPhone" data-i18n-placeholder="cart_phone_ph" placeholder="Enter phone" required pattern="[0-9]+" title="Numbers only">
+              <span class="field-error" id="errPhone"></span>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-field">
+              <label for="cartEmail" data-i18n="cart_email">Email <span class="required">*</span></label>
+              <input type="email" id="cartEmail" data-i18n-placeholder="cart_email_ph" placeholder="Enter email" required>
+              <span class="field-error" id="errEmail"></span>
+            </div>
+            <div class="form-field">
+              <label for="cartProductName" data-i18n="cart_product">Product Name</label>
+              <input type="text" id="cartProductName" readonly placeholder="—">
+            </div>
+            <div class="form-field">
+              <label for="cartSize" data-i18n="size">Size <span class="required">*</span></label>
+              <input type="text" id="cartSize" class="size-input cart-size-input" inputmode="numeric" data-i18n-placeholder="size_ph" placeholder="Write your size" required pattern="[0-9]+" title="Numbers only">
+              <span class="field-error" id="errSize"></span>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-field">
+              <label for="cartPrice" data-i18n="cart_price">Product Price</label>
+              <input type="text" id="cartPrice" readonly placeholder="—">
+            </div>
+            <div class="form-field">
+              <label for="cartShipping" data-i18n="cart_shipping">Shipping Fees</label>
+              <input type="text" id="cartShipping" readonly data-i18n-placeholder="cart_shipping_pending" placeholder="Enter address first">
+            </div>
+          </div>
+          <div class="form-field">
+            <label for="cartAddress" data-i18n="cart_address">Address <span class="required">*</span></label>
+            <textarea id="cartAddress" rows="3" data-i18n-placeholder="cart_address_ph" placeholder="Enter address" required></textarea>
+            <span class="field-error" id="errAddress"></span>
+          </div>
+          <div class="form-field">
+            <label for="cartTotal" data-i18n="cart_total">Total Amount</label>
+            <input type="text" id="cartTotal" readonly class="cart-total-field" placeholder="—">
+          </div>
+          <p class="cart-empty-note" id="cartEmptyNote" data-i18n="cart_empty">No product selected yet.</p>
+          <button type="submit" class="btn btn-primary btn-lg cart-submit-btn" data-i18n="cart_submit">Place Order</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- 8. REVIEWS -->
+    <section class="section reviews" id="reviews">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag" data-i18n="review_tag">Testimonials</span>
+          <h2 class="section-title" data-i18n="review_title">What Our Customers Say</h2>
+          <p class="section-desc" data-i18n="review_desc">Real stories from real people.</p>
+        </div>
+        <div class="reviews-grid">
+          <div class="review-card reveal glass">
+            <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+            <p class="review-text">"The quality is outstanding! Shoezy has become my go-to brand for all footwear."</p>
+            <div class="review-author">
+              <img src="images/avatars/sarah.jpg" alt="Sarah">
+              <div><strong>Sarah Mitchell</strong><span data-i18n="verified">Verified Buyer</span></div>
+            </div>
+          </div>
+          <div class="review-card reveal glass">
+            <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+            <p class="review-text">"Fast delivery and the formal shoes fit perfectly. Highly recommend!"</p>
+            <div class="review-author">
+              <img src="images/avatars/james.jpg" alt="James">
+              <div><strong>James Rodriguez</strong><span data-i18n="verified">Verified Buyer</span></div>
+            </div>
+          </div>
+          <div class="review-card reveal glass">
+            <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-stroke"></i></div>
+            <p class="review-text">"Incredible support and style. The return process was also super easy."</p>
+            <div class="review-author">
+              <img src="images/avatars/emily.jpg" alt="Emily">
+              <div><strong>Emily Chen</strong><span data-i18n="verified">Verified Buyer</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. SUBSCRIBE -->
+    <section class="newsletter" id="newsletter">
+      <div class="container">
+        <div class="newsletter-inner reveal glass">
+          <div class="newsletter-content">
+            <span class="section-tag" data-i18n="sub_tag">Stay Connected</span>
+            <h2 class="section-title" data-i18n="sub_title">Get Exclusive Offers & Updates</h2>
+            <p data-i18n="sub_desc">Subscribe and get 15% off your first order.</p>
+          </div>
+          <form class="newsletter-form" id="newsletterForm">
+            <div class="form-group">
+              <input type="email" data-i18n-placeholder="sub_email_ph" placeholder="Enter email" required>
+              <button type="submit" class="btn btn-primary" data-i18n="sub_btn">Subscribe</button>
+            </div>
+            <p class="form-note"><i class="fas fa-lock"></i> <span data-i18n="sub_note">We respect your privacy.</span></p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10. CONTACT -->
+    <section class="section contact" id="contact">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag" data-i18n="contact_tag">Get in Touch</span>
+          <h2 class="section-title" data-i18n="contact_title">Contact Us</h2>
+          <p class="section-desc" data-i18n="contact_desc">Have a question? We'd love to hear from you.</p>
+        </div>
+        <div class="contact-grid">
+          <div class="contact-info reveal">
+            <div class="contact-item glass">
+              <div class="contact-icon"><i class="fas fa-location-dot"></i></div>
+              <div><h4 data-i18n="contact_address">Address</h4><p>Cairo, Egypt<br>Nasr City, Abbas El Akkad St.</p></div>
+            </div>
+            <div class="contact-item glass">
+              <div class="contact-icon"><i class="fas fa-phone"></i></div>
+              <div><h4 data-i18n="contact_phone">Phone</h4><p>+20 100 555 SHOE<br>Sun – Thu, 9am – 6pm</p></div>
+            </div>
+            <div class="contact-item glass">
+              <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+              <div><h4 data-i18n="contact_email">Email</h4><p>hello@shoezy.com<br>support@shoezy.com</p></div>
+            </div>
+          </div>
+          <form class="contact-form reveal glass" id="contactForm">
+            <div class="form-row">
+              <div class="form-field">
+                <label for="name" data-i18n="contact_name">Full Name</label>
+                <input type="text" id="name" required>
+              </div>
+              <div class="form-field">
+                <label for="email" data-i18n="contact_email">Email</label>
+                <input type="email" id="email" required>
+              </div>
+            </div>
+            <div class="form-field">
+              <label for="subject" data-i18n="contact_subject">Subject</label>
+              <input type="text" id="subject">
+            </div>
+            <div class="form-field">
+              <label for="message" data-i18n="contact_message">Message</label>
+              <textarea id="message" rows="5" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary" data-i18n="contact_send">Send Message</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- 11. FAQ -->
+    <section class="section faq-section alt-bg" id="faq">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag" data-i18n="faq_tag">Help Center</span>
+          <h2 class="section-title" data-i18n="faq_title">Frequently Asked Questions</h2>
+          <p class="section-desc" data-i18n="faq_desc">Find answers to common questions.</p>
+        </div>
+        <div class="faq-list reveal">
+          <div class="faq-item glass">
+            <button class="faq-question" type="button"><span data-i18n="faq_q1">How long does delivery take?</span><i class="fas fa-chevron-down"></i></button>
+            <div class="faq-answer"><p data-i18n="faq_a1">Orders inside Cairo arrive within 2–3 business days.</p></div>
+          </div>
+          <div class="faq-item glass">
+            <button class="faq-question" type="button"><span data-i18n="faq_q2">What is your return policy?</span><i class="fas fa-chevron-down"></i></button>
+            <div class="faq-answer"><p data-i18n="faq_a2">We offer 30-day hassle-free returns.</p></div>
+          </div>
+          <div class="faq-item glass">
+            <button class="faq-question" type="button"><span data-i18n="faq_q3">What payment methods do you accept?</span><i class="fas fa-chevron-down"></i></button>
+            <div class="faq-answer"><p data-i18n="faq_a3">Cash on delivery, cards, and mobile wallets.</p></div>
+          </div>
+          <div class="faq-item glass">
+            <button class="faq-question" type="button"><span data-i18n="faq_q4">How much is shipping?</span><i class="fas fa-chevron-down"></i></button>
+            <div class="faq-answer"><p data-i18n="faq_a4">Inside Cairo 50 EGP. Outside Cairo 100 EGP.</p></div>
+          </div>
+          <div class="faq-item glass">
+            <button class="faq-question" type="button"><span data-i18n="faq_q5">How do I track my order?</span><i class="fas fa-chevron-down"></i></button>
+            <div class="faq-answer"><p data-i18n="faq_a5">You will receive a confirmation email with tracking details.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#home" class="logo"><span class="logo-icon"><i class="fas fa-shoe-prints"></i></span><span class="logo-text">Shoe<span class="accent">zy</span></span></a>
+          <p data-i18n="footer_desc">Premium footwear for the modern lifestyle.</p>
+          <div class="social-links">
+            <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" aria-label="Twitter"><i class="fab fa-x-twitter"></i></a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <h4 data-i18n="footer_quick">Quick Links</h4>
+          <ul>
+            <li><a href="#home" data-i18n="nav_home">Home</a></li>
+            <li><a href="#products" data-i18n="nav_products">Products</a></li>
+            <li><a href="#sale" data-i18n="nav_sale">Sale</a></li>
+            <li><a href="#cart" data-i18n="nav_cart">Cart</a></li>
+            <li><a href="#faq" data-i18n="nav_faq">FAQ</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4 data-i18n="footer_categories">Categories</h4>
+          <ul>
+            <li><a href="#products" data-i18n="tab_men">Men Shoes</a></li>
+            <li><a href="#products" data-i18n="tab_women">Women Shoes</a></li>
+            <li><a href="#products" data-i18n="tab_kids">Kids Shoes</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4 data-i18n="footer_support">Support</h4>
+          <ul>
+            <li><a href="#faq" data-i18n="nav_faq">FAQ</a></li>
+            <li><a href="#contact" data-i18n="nav_contact">Contact</a></li>
+            <li><a href="#cart" data-i18n="nav_cart">Cart</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Shoezy. <span data-i18n="footer_rights">All rights reserved.</span></p>
+      </div>
+    </div>
+  </footer>
+
+  <div class="search-overlay" id="searchOverlay">
+    <div class="search-modal glass">
+      <div class="search-header">
+        <i class="fas fa-search"></i>
+        <input type="text" id="searchInput" data-i18n-placeholder="search_ph" placeholder="Search..." autocomplete="off">
+        <button class="search-close" id="searchClose"><i class="fas fa-times"></i></button>
+      </div>
+      <div class="search-results" id="searchResults"></div>
+    </div>
+  </div>
+
+  <div class="orders-overlay" id="ordersOverlay">
+    <div class="orders-modal glass">
+      <div class="orders-header">
+        <h3 data-i18n="orders_title">Your Orders</h3>
+        <button class="search-close" id="ordersClose" type="button"><i class="fas fa-times"></i></button>
+      </div>
+      <div class="orders-list" id="ordersList"></div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast"></div>
+
+  <script src="js/i18n.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
